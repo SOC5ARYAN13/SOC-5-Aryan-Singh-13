@@ -1,6 +1,6 @@
-# C++ Programming Lab Manual — Units I to III
+# C++ Programming Lab Manual — Units I to V
 
-This repository contains the nine experiment programs from Units I, II and III of the supplied C++ Programming Lab Manual.
+This repository contains the nine experiment programs from Units I, II ,III and IV of the supplied C++ Programming Lab Manual.
 
 ## Unit I — Introduction to Object-Oriented Programming
 
@@ -20,17 +20,7 @@ This repository contains the nine experiment programs from Units I, II and III o
 2. Multiple and Hierarchical Inheritance
 3. Hybrid Inheritance and Ambiguity Resolution
 
-## How to Compile and Run
-
-Open a `.cpp` file in VS Code or another C++ IDE. Using g++:
-
-```bash
-g++ filename.cpp -o program
-./program
-```
-
-On Windows, run `program.exe`. Enter the input requested by the program in the terminal.
-
-## Note
-
-The code has been transcribed from the supplied lab manual and formatted as separate `.cpp` files. PDF line breaks and spacing were cleaned up for normal source-code use; the examples and their main logic are retained.
+ ## Unit IV - Polymorphism and Pointers
+ 1.function and operating overloading
+ 2.virtual functions and runtime polymorphism
+ 3.pointers,this pointer and abstract classes
